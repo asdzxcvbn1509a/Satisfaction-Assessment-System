@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satisfaction Assessment System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="panel" class="container">
+      <strong>How satisfied are you with the service?</strong>
+      <div
+        class="rating-container"
+        role="group"
+        aria-label="Satisfaction rating options"
+      >
+        <div
+          class="rating"
+          role="button"
+          tabindex="0"
+          aria-label="Not satisfied"
+        >
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Face-sad.svg/500px-Face-sad.svg.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <small>Not Satisfied</small>
+        </div>
+        <div class="rating" role="button" tabindex="0" aria-label="Indifferent">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa6GfPn8UUJw2v2zzOM-RFSjNJQ4WeN9KgHg&s"
+            alt=""
+            aria-hidden="true"
+          />
+          <small>Indifferent</small>
+        </div>
+        <div
+          class="rating"
+          role="button"
+          tabindex="0"
+          aria-label="Very satisfied"
+        >
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/8/85/Smiley.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <small>Very Satisfied</small>
+        </div>
+      </div>
+      <button
+        class="btn"
+        id="send"
+        aria-label="Submit your satisfaction evaluation"
+      >
+        Submit Evaluation Results
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
